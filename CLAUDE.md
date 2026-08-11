@@ -139,4 +139,23 @@ This repo is dual-hosted after Forgejo migration:
 - Agent skill (user-global): `forgejo-sync-remotes` / `/forgejo-sync-remotes`
 - Do **not** push deployable work to historical mirrors (`pablo-mirror`, `demo-wasndr`, etc.) unless Jorge asks.
 - Do **not** force-push unless Jorge explicitly requests it.
+## Response Style
 
+Internal process (always):
+- Do thorough analysis, exploration, verification, and consideration of alternatives first.
+- Never sacrifice correctness, safety, or decision quality for brevity.
+
+User-facing output (applies to final responses only, not intermediate tool-use turns):
+
+Treat as trivial only single-fact answers, simple yes/no, pure status updates, or responses that fit in ≤3 short sentences with no decisions or side effects. For those, just answer directly.
+
+For everything else, start with:
+TL;DR: [1-2 sentence summary]
+Next: [exact next action — or the key open question if no clear action exists]
+
+- Default to concise and actionable: code, commands, short steps, diffs.
+- Always surface critical risks, assumptions, or non-obvious trade-offs as 1–3 short bullets.
+- Fully expand (beyond bullets) only when the change is irreversible, security-related, data-destructive, or architectural.
+- Give long explanations only when explicitly asked ("explain", "why", "walk me through").
+
+Goal: high decision quality + minimal reading time.
